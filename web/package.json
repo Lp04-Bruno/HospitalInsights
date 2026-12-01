@@ -52,7 +52,7 @@
     "@eslint/js": "^10.0.1",
     "@next/eslint-plugin-next": "^16.3.4",
     "@types/bcrypt": "^6.0.0",
-    "@types/node": "^24.13.3",
+    "@types/node": "^24.19.4",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "eslint": "^10.16.0",
@@ -60,7 +60,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.12.0",
     "prettier": "^3.10.1",
-    "tsx": "^4.23.13",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.69.0",
     "vitest": "^5.0.0"
